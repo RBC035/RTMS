@@ -1,0 +1,56 @@
+There are 4 points / Stands 
+
+a) Darajani Stand
+b) Kijangwani Bus Stand
+c) Bakhresa Stand
+d) Saateni Stand 
+
+There are 5 roads
+
+  AB: "Karume Road",
+  AD: "Benjamin Mkapa Road",
+  AC: "Malawi Road",
+  BC: "Mlandege Road",
+  CD: "Felix Moumie Road",
+
+  each road has IRI, Traffic and Distance
+
+  So time to create the posible route to attande distination of each stand 
+  a) to b) posible route
+  =======================
+
+  => Karume road to Felix Moumie Road
+  => Benjamin Mkapa Road then Malawi Road to Felix Moumie Road
+  => Karume road then Mlandege Road then Malawi Road to Felix Moumie Road
+  => Benjamin Mkapa then Mlandege Road then Karume road to Felix Moumie Road
+
+
+    a) to c) posible route
+  =======================
+=> Benjamin Mkapa Road to  Malawi Road
+=> Benjamin Mkapa then  Karume road then Mlandege Road to Malawi Road
+=> Benjamin Mkapa then  Karume road then  Felix Moumie Road to Malawi Road
+
+  a) to d) posible route
+
+  => Benjamin Mkapa Road to  Malawi Road
+  => Benjamin Mkapa then  Karume road then Mlandege Road to Malawi Road
+=> Benjamin Mkapa then  Karume road then  Felix Moumie Road to Malawi Road
+
+  b) to c) posible route
+
+  => Felix Moumie Road to Malawi road 
+  => Felix Moumie Road then  Karume road then Mlandege road to Malawi road
+  => Felix Moumie Road then Karume road then Benjamin Mkapa road to Malawi road
+
+    b) to d) posible route
+  => Felix Moumie Road to Malawi road 
+  => Felix Moumie Road then  Karume road then Mlandege road to Malawi road
+  => Felix Moumie Road then Karume road then Benjamin Mkapa road to Malawi road
+
+c) to d)
+
+=> Direct Malawi road  
+=> Malawi road then Mlandege road then Karume road then Felix Moumie road to Malawi road 
+=> Malawi road  then Benjamin road then Karume road then Mlandege road Malawi road 
+=> Malawi road  then Benjamin road then Karume road then  Felix Moumie road to Malawi road 
